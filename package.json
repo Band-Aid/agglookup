@@ -1,12 +1,12 @@
 {
   "name": "agglookup",
   "displayName": "aggtablelookup",
-  "description": "look up pendo agg table",
-  "private":"true",
+  "description": "Search Pendo aggregation sources and fields without leaving your editor",
+  "private": true,
   "version": "1.0.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/agglookup.git"
+    "url": "https://github.com/Band-Aid/agglookup.git"
   },
   "engines": {
     "vscode": "^1.96.0"
@@ -15,14 +15,20 @@
     "Other"
   ],
   "activationEvents": [
-    "onCommand:agglookup.show"
+    "onStartupFinished"
   ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
         "command": "agglookup.show",
-        "title": "agglookup: show"
+        "title": "Explore Schema",
+        "category": "Agg Lookup"
+      },
+      {
+        "command": "agglookup.reload",
+        "title": "Reload Schema",
+        "category": "Agg Lookup"
       }
     ],
     "configuration": {
@@ -33,17 +39,24 @@
           "type": "boolean",
           "default": false,
           "description": "Enable hover provider for table definitions"
+        },
+        "agglookup.schemaFile": {
+          "type": "string",
+          "default": "",
+          "scope": "application",
+          "description": "Absolute path to an optional local JSON schema. It is merged with the built-in catalog and never sent to a server."
         }
       }
     }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./ && node -e \"require('fs').copyFileSync('tables.json', 'out/tables.json')\"",
+    "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
     "pretest": "npm run compile && npm run lint",
-    "lint": "eslint src",
-    "test": "vscode-test"
+    "lint": "eslint src && node --check media/explorer.js",
+    "test": "vscode-test",
+    "test:unit": "npm run compile && node --test scripts/catalog.test.cjs"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
@@ -55,8 +68,5 @@
     "@vscode/test-electron": "^2.4.1",
     "eslint": "^9.16.0",
     "typescript": "^5.7.2"
-  },
-  "dependencies": {
-    "marked": "^15.0.4"
   }
 }
