@@ -1,6 +1,6 @@
 {
   "visitors": [
-    "visitorld",
+    "visitorId",
     "metadata",
     "metadata.auto.accountid",
     "metadata.auto.accountids",
@@ -125,7 +125,7 @@
     "feedbackVisibility"
   ],
   "events": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "hour",
@@ -154,7 +154,7 @@
     "properties"
   ],
   "pageEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "hour",
@@ -176,7 +176,7 @@
     "properties"
   ],
   "featureEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "hour",
@@ -198,7 +198,7 @@
     "properties"
   ],
   "trackEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "hour",
@@ -216,7 +216,7 @@
     "properties"
   ],
   "guideEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "browserTime",
@@ -243,7 +243,7 @@
     "uiElementActions"
   ],
   "pollEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "browserTime",
@@ -266,7 +266,7 @@
     "properties"
   ],
   "guidesSeen": [
-    "visitorld",
+    "visitorId",
     "guideId",
     "guideStepId",
     "firstSeenAt",
@@ -278,14 +278,14 @@
     "lastState"
   ],
   "pollsSeen": [
-    "visitorld",
+    "visitorId",
     "guideId",
     "pollId",
     "time",
     "pollResponse"
   ],
   "singleEvents": [
-    "visitorld",
+    "visitorId",
     "accountId",
     "appId",
     "hour",
@@ -301,7 +301,5 @@
     "tabId",
     "properties"
   ],
-  "emailEvents": [
-    "WIP"
-  ]
+  "emailEvents": []
 }

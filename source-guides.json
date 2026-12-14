@@ -1,0 +1,123 @@
+{
+  "visitors": {
+    "kind": "object",
+    "description": "Visitor records and their metadata.",
+    "parameters": []
+  },
+  "accounts": {
+    "kind": "object",
+    "description": "Account records and their metadata.",
+    "parameters": []
+  },
+  "pages": {
+    "kind": "object",
+    "description": "Tagged page definitions. Look here for names and rules; use pageEvents for usage.",
+    "parameters": [
+      "appId"
+    ]
+  },
+  "features": {
+    "kind": "object",
+    "description": "Tagged feature definitions. Look here for names and rules; use featureEvents for clicks.",
+    "parameters": [
+      "appId"
+    ]
+  },
+  "trackTypes": {
+    "kind": "object",
+    "description": "Track Event definitions. Use trackEvents for their activity.",
+    "parameters": [
+      "appId"
+    ]
+  },
+  "guides": {
+    "kind": "object",
+    "description": "Guide definitions, steps, and publishing information.",
+    "parameters": [
+      "appId"
+    ]
+  },
+  "groups": {
+    "kind": "object",
+    "description": "Product area definitions.",
+    "parameters": []
+  },
+  "events": {
+    "kind": "event",
+    "description": "General app activity in time buckets.",
+    "parameters": [
+      "appId",
+      "blacklist"
+    ]
+  },
+  "pageEvents": {
+    "kind": "event",
+    "description": "Activity for tagged pages.",
+    "parameters": [
+      "appId",
+      "pageId",
+      "blacklist"
+    ]
+  },
+  "featureEvents": {
+    "kind": "event",
+    "description": "Clicks and activity for tagged features.",
+    "parameters": [
+      "appId",
+      "featureId",
+      "blacklist"
+    ]
+  },
+  "trackEvents": {
+    "kind": "event",
+    "description": "Usage for custom Track Events.",
+    "parameters": [
+      "appId",
+      "blacklist"
+    ]
+  },
+  "guideEvents": {
+    "kind": "event",
+    "description": "Guide impressions and step events.",
+    "parameters": [
+      "appId",
+      "guideId",
+      "blacklist"
+    ]
+  },
+  "pollEvents": {
+    "kind": "event",
+    "description": "Poll interaction events and responses.",
+    "parameters": [
+      "appId",
+      "pollId",
+      "blacklist"
+    ]
+  },
+  "guidesSeen": {
+    "kind": "event",
+    "description": "Summary of guide views per visitor.",
+    "parameters": [
+      "guideId"
+    ]
+  },
+  "pollsSeen": {
+    "kind": "event",
+    "description": "Summary of poll responses per visitor.",
+    "parameters": [
+      "pollId"
+    ]
+  },
+  "singleEvents": {
+    "kind": "event",
+    "description": "Individual events rather than aggregate buckets.",
+    "parameters": [
+      "appId",
+      "blacklist"
+    ]
+  },
+  "emailEvents": {
+    "kind": "reference",
+    "description": "Guide email events. No verified field list is included in this catalog."
+  }
+}
