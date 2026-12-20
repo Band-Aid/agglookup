@@ -4,3 +4,5 @@ node_modules
 .vscode-test/
 *.vsix
 .DS_Store
+# Optional schema that can be bundled in a private VSIX.
+/supplemental-schema.json
